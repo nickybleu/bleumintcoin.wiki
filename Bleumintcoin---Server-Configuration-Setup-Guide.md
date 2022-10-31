@@ -1,0 +1,126 @@
+## [BleuMintCoin_Installation-V1.0.docx]
+_Download & Connect - winscp s/w_
+_commands - puTTY terminal fire 	////   _
+
+
+### Step by Step Guide to Build your coin(Commends)
+_**sudo apt install git**_
+
+**Step 1: Install the prerequisite**
+
+**_sudo apt-get update_** 
+ 
+![image](https://user-images.githubusercontent.com/65886153/198962276-0459c01a-9c4a-4591-8204-aa9c529fbf33.png)
+
+
+
+_**sudo apt-get install build-essential**_
+
+**_sudo apt-get install build-essential libssl-dev_**
+
+![image](https://user-images.githubusercontent.com/65886153/198961845-85d21ede-130d-4426-a604-80238e33bba3.png)
+---------------------------------------
+![image](https://user-images.githubusercontent.com/65886153/198961884-6f032737-b7db-4778-ab8f-c489312dfe4d.png)
+
+ 
+***
+
+_**sudo apt-get install autoconf libtool pkg-config libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libevent-dev libqt4-dev libcanberra-gtk-module libdb++-dev**_
+---------------
+![image](https://user-images.githubusercontent.com/65886153/198963030-e8b3c818-1790-4b2c-b88c-db9c704a3886.png)
+-------------
+![image](https://user-images.githubusercontent.com/65886153/198963058-921c1a45-b1c4-41ad-b984-52dbc0d66f9c.png)
+
+
+
+ 
+ 
+**Step 2: Install BerkeleyDB using the below commands (If not already Installed)**
+
+_**wget http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gzcd**_
+
+_**wget http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz**_
+
+---------------
+![image](https://user-images.githubusercontent.com/65886153/198963601-aef7dc50-8682-4294-a3a3-1e5087b00428.png)
+ 
+_**tar -xvf db-4.8.30.NC.tar.gz**_
+
+![image](https://user-images.githubusercontent.com/65886153/198963672-9e77534d-9737-4aa8-a236-24d4ce32f569.png)
+
+_**cd db-4.8.30.NC/build_unix**_
+
+![image](https://user-images.githubusercontent.com/65886153/198964050-4b8c2e63-97a5-4f76-878c-296b4bbc4b57.png)
+
+mkdir -p build
+ 
+BDB_PREFIX=$(pwd)/build
+ 
+
+cd../dist/configure --disable-shared --enable-cxx --with-pic --prefix=$BDB_PREFIX
+ 
+cd
+ 
+Step 3: Build the Coin
+cd /home/ubuntu/bleumintcoin/
+./autogen.sh
+cd ~
+If permission denied – run >>  sudo chmod –R 775 /home/ubuntu/bleumintcoin/
+ 
+
+apt install automake libtool
+ 
+cd /home/ubuntu/bleumintcoin/
+./autogen.sh
+ 
+
+./configure CPPFLAGS="-I${BDB_PREFIX}/include/ -O2" LDFLAGS="-L${BDB_PREFIX}/lib/"
+ 
+ ./autogen.sh && ./configure --with-incompatible-bdb && make
+make
+cd /home/ubuntu/bleumintcoin/
+
+cd src
+
+./bleumintcoind
+
+
+cd src/bleumintcoind
+
+
+root/Nicky@2022
+root@SERVERONE16GB4CPU:~#
+/home/ubuntu/bleumintcoin/
+sudo chmod –R 775 /home/ubuntu/bleumintcoin/
+1 000 000 0
+1 000 000 000
+
+
+ 
+
+
+
+Last login: Thu Jan 27 06:15:47 2022
+root@SERVERONE16GB4CPU:~#
+
+/home/ubuntu/bleumintcoin
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
