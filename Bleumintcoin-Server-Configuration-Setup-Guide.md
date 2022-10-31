@@ -1,4 +1,4 @@
-## [BleuMintCoin_Installation-V1.0.docx]
+## [BleuMintCoin_Installation-V1.0]
 _Download & Connect - winscp s/w_
 _commands - puTTY terminal fire 	////   _
 
