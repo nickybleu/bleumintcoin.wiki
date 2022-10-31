@@ -52,26 +52,37 @@ _**cd db-4.8.30.NC/build_unix**_
 
 ![image](https://user-images.githubusercontent.com/65886153/198964050-4b8c2e63-97a5-4f76-878c-296b4bbc4b57.png)
 
-mkdir -p build
- 
-BDB_PREFIX=$(pwd)/build
- 
+_**mkdir -p build**_
 
-cd../dist/configure --disable-shared --enable-cxx --with-pic --prefix=$BDB_PREFIX
- 
-cd
- 
-Step 3: Build the Coin
-cd /home/ubuntu/bleumintcoin/
-./autogen.sh
-cd ~
-If permission denied – run >>  sudo chmod –R 775 /home/ubuntu/bleumintcoin/
- 
+![image](https://user-images.githubusercontent.com/65886153/198964298-4b45bf70-b78c-4a6a-a2f0-8ae41c1b9fd0.png)
 
-apt install automake libtool
+_**BDB_PREFIX=$(pwd)/build**_
+
+![image](https://user-images.githubusercontent.com/65886153/198964341-cb3b6345-69c8-47fd-b9e3-36fca46144d0.png)
+
+
+_**cd../dist/configure --disable-shared --enable-cxx --with-pic --prefix=$BDB_PREFIX**_
+
+![image](https://user-images.githubusercontent.com/65886153/198964411-6983e3fc-d0ea-458f-8a94-e1017fd7dbce.png)
+
+
+_**cd**_
  
-cd /home/ubuntu/bleumintcoin/
-./autogen.sh
+_**Step 3: Build the Coin**_
+
+_**cd /home/ubuntu/bleumintcoin/**_
+
+_**./autogen.sh**_
+
+**cd ~**
+
+_**If permission denied – run >>  sudo chmod –R 775 /home/ubuntu/bleumintcoin/**_
+
+_**apt install automake libtool**_
+
+_**cd /home/ubuntu/bleumintcoin/**_
+
+_**./autogen.sh**_
  
 
 ./configure CPPFLAGS="-I${BDB_PREFIX}/include/ -O2" LDFLAGS="-L${BDB_PREFIX}/lib/"
