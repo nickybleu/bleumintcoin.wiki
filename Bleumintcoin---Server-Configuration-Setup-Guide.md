@@ -78,60 +78,60 @@ _**./autogen.sh**_
 
 _**If permission denied – run >>  sudo chmod –R 775 /home/ubuntu/bleumintcoin/**_
 
+![image](https://user-images.githubusercontent.com/65886153/198965323-947218c7-d471-4bbc-8826-3b8addaff01b.png)
+
+
 _**apt install automake libtool**_
+
+![image](https://user-images.githubusercontent.com/65886153/198965687-97aebfa3-94b6-4b3f-ade3-d46c7b8763d5.png)
+
+
 
 _**cd /home/ubuntu/bleumintcoin/**_
 
 _**./autogen.sh**_
- 
 
-./configure CPPFLAGS="-I${BDB_PREFIX}/include/ -O2" LDFLAGS="-L${BDB_PREFIX}/lib/"
- 
- ./autogen.sh && ./configure --with-incompatible-bdb && make
-make
-cd /home/ubuntu/bleumintcoin/
-
-cd src
-
-./bleumintcoind
-
-
-cd src/bleumintcoind
-
-
-root/Nicky@2022
-root@SERVERONE16GB4CPU:~#
-/home/ubuntu/bleumintcoin/
-sudo chmod –R 775 /home/ubuntu/bleumintcoin/
-1 000 000 0
-1 000 000 000
+![image](https://user-images.githubusercontent.com/65886153/198965821-8d464d72-fbeb-498d-a7b7-354ac3f88d93.png)
 
 
  
 
+_**./configure CPPFLAGS="-I${BDB_PREFIX}/include/ -O2" LDFLAGS="-L${BDB_PREFIX}/lib/"**_
+
+![image](https://user-images.githubusercontent.com/65886153/198965966-773c88ff-5ab3-493b-a151-d991b621448b.png)
+
+_**./autogen.sh && ./configure --with-incompatible-bdb && make**_
+
+_**make**_
+
+_**cd /home/ubuntu/bleumintcoin/**_
+
+_**cd src**_
+
+_**./bleumintcoind**_
+
+_**cd src/bleumintcoind**_
+
+**_root/Nicky@2022_**
+
+**_root@SERVERONE16GB4CPU:~#_**
+
+**_/home/ubuntu/bleumintcoin/_**
+
+**_sudo chmod –R 775 /home/ubuntu/bleumintcoin/_**
+
+**_1 000 000 0_**
+
+**_1 000 000 000_**
+
+![image](https://user-images.githubusercontent.com/65886153/198966528-b1d0c415-ecdf-462e-a4f8-93fe99e3f7fe.png)
 
 
-Last login: Thu Jan 27 06:15:47 2022
-root@SERVERONE16GB4CPU:~#
+_Last login: Thu Jan 27 06:15:47 2022_
+_root@SERVERONE16GB4CPU:~#_
+_/home/ubuntu/bleumintcoin_
 
-/home/ubuntu/bleumintcoin
-
-
-
+![image](https://user-images.githubusercontent.com/65886153/198966642-1d6194f6-c2b9-410d-a873-05b6449e9e9f.png)
 
 
-
-
-
-
-
-
- 
-
- 
-
-
-
- 
-
- 
+![image](https://user-images.githubusercontent.com/65886153/198966670-f2b6be86-066b-4d08-bfbc-ffc7e28d2cb6.png)
